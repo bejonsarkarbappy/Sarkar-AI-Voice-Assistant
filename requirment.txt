@@ -1,0 +1,5 @@
+# Python dependencies for Sarkar AI project
+speechrecognition
+pyttsx3
+pyaudio
+requests
